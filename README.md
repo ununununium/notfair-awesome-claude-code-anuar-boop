@@ -573,6 +573,7 @@ tmux attach -t claude
 | [Claude Code SDK](https://www.npmjs.com/package/@anthropic-ai/claude-code) | Official Node.js SDK |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Curated MCP server collection |
 | [MCP Framework](https://github.com/modelcontextprotocol) | Build your own MCP servers |
+| [toprank](https://github.com/nowork-studio/toprank) | Open-source Claude Code plugin for SEO and Google Ads workflows with 9 skills, including schema markup, keyword bid adjustments, and CMS publishing. |
 
 ---
 
