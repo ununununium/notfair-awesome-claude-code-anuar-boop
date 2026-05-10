@@ -222,6 +222,7 @@ Model Context Protocol servers extend Claude Code with additional capabilities. 
 | [Figma](https://github.com/nichochar/open-figma-mcp) | Access Figma design files |
 | [val.town](https://docs.val.town/integrations/model-context-protocol/) | Run serverless functions |
 | [Neon](https://github.com/neondatabase/mcp-server-neon) | Neon serverless Postgres management |
+| [NotFair](https://notfair.co) | Hosted Google Ads MCP server: diagnose campaigns, recommend optimizations, and execute approved changes via the Google Ads API with a human-approval gate |
 
 ### Adding MCP Servers
 
