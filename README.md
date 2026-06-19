@@ -571,6 +571,7 @@ tmux attach -t claude
 |------|-------------|
 | [Claude Code GitHub Action](https://github.com/anthropics/claude-code-action) | Official GitHub Action for CI/CD |
 | [Claude Code SDK](https://www.npmjs.com/package/@anthropic-ai/claude-code) | Official Node.js SDK |
+| [NotFair](https://github.com/nowork-studio/NotFair) | Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads — connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Curated MCP server collection |
 | [MCP Framework](https://github.com/modelcontextprotocol) | Build your own MCP servers |
 
